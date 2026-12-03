@@ -17,6 +17,7 @@ Full-time from **23 June 2027**, or part-time (20 h/week) in Barcelona from **mi
 | 📡 [**pulsed-radar**](https://github.com/Adh3r/pulsed-radar) · MATLAB | Radar processing chain from echoes to detections: Barker-13 pulse compression, MTI, CA-CFAR, ROC | Detects a 0.1 m² target at 12.3 km that is invisible before compression; 49 tests against closed-form theory and Monte Carlo |
 | 🛰️ [**gnss-matlab**](https://github.com/Adh3r/gnss-matlab) · MATLAB | GNSS from scratch: orbits from YUMA almanacs and TLEs, ECEF/WGS-84/NED, DOP, least-squares positioning | Fix converges in 5 iterations from ~13,000 km away; sky plot and DOP match gnssmissionplanning.com |
 | 🚁 [**quadrotor-gnc**](https://github.com/Adh3r/quadrotor-gnc) · Python | Nonlinear quadrotor flight control: 6-DOF model with motor dynamics, cascaded PID tuned by loop shaping, LQR with integral action | Measured delay margin (29 ms) within 5 % of the frequency-domain prediction (28 ms); nonlinear step response on the linear design; tests in CI |
+| 🧭 [**ins-eskf**](https://github.com/Adh3r/ins-eskf) · C++17 | GNSS-aided inertial navigation: 15-state error-state Kalman filter (Eigen) with strapdown mechanisation, χ² innovation gating and an optional ROS 2 node | Covariance consistent over 100 Monte Carlo runs (NEES 15.06 vs 15), including a 20 s GNSS outage; reproduces the quadrotor-gnc trajectory to 7 mm; 33 tests, sanitizers and ROS 2 build in CI |
 | 🌀 [**lid-driven-cavity**](https://github.com/Adh3r/lid-driven-cavity) · Python | Navier–Stokes CFD solver: direct Newton solver for steady flow, Runge–Kutta for transients | Matches the spectral benchmark to 2 × 10⁻⁶; second-order accuracy measured on grids up to 513² |
 | ✈️ [**atfm-gdp-lebl**](https://github.com/Adh3r/atfm-gdp-lebl) · Python | Air traffic flow management at Barcelona–El Prat: ground delay programs, optimal ground holding, rail substitution | Exact slot optimisation cuts the cost of delay by 23 % on a real traffic day; parameters traced to EUROCONTROL and ICAO sources; 90 tests |
 
@@ -36,7 +37,7 @@ filter with a particle filter, to be evaluated in ArduPilot SITL (QuadPlane).
 | Estimation and control | Kalman filter / error-state KF (ESKF), particle filter, loop shaping, cascaded PID, LQR/LQI, stability margins |
 | Numerical methods | finite differences, Newton's method with sparse Jacobians, Runge–Kutta, verification and validation, grid convergence |
 | Optimisation and ATM | assignment problems, integer programming, queueing (Newell curves), ATFM regulations, cost of delay |
-| Software | Python (NumPy, SciPy, pandas, pytest, ruff), MATLAB (`matlab.unittest`), Git, GitHub Actions |
+| Software | C++17 (Eigen, CMake, GoogleTest, sanitizers), ROS 2, Python (NumPy, SciPy, pandas, pytest, ruff), MATLAB (`matlab.unittest`), Git, GitHub Actions |
 
 ## How I work
 
