@@ -6,9 +6,9 @@ I write simulation, estimation and optimisation software for aerospace problems,
 validate it against theory and published benchmarks.
 
 🎯 **Seeking an internship in GNC, radar, UAV or defense systems engineering.**
-Full-time from **23 June 2027**, or part-time from **January 2027** · open to an industry Bachelor's thesis
+Full-time from **23 June 2027**, or part-time (20 h/week) in Barcelona from **mid-April 2027** · open to an industry Bachelor's thesis
 
-📧 [adruizherrero@gmail.com](mailto:adruizherrero@gmail.com) · 🗣️ Spanish (native) · Catalan (C1) · English (B2, C1 in progress)
+📧 [adruizherrero@gmail.com](mailto:adruizherrero@gmail.com) · 🗣️ Spanish (native) · Catalan (native, C1 certificate) · English (B2, C1 in progress)
 
 ## Projects
 
