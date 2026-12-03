@@ -1,14 +1,14 @@
 # Adam Ruiz Herrero
 
 **B.Sc. in Aerospace Systems Engineering, EETAC – Universitat Politècnica de Catalunya (UPC), Spain**
-Navigational Systems specialisation · final-year courses · expected graduation 2027–28
+Air Navigation specialisation · final-year courses · expected graduation 2027–28
 I write simulation, estimation and optimisation software for aerospace problems, and I
 validate it against theory and published benchmarks.
 
 🎯 **Seeking an internship in GNC, radar, UAV or defense systems engineering.**
 Full-time from **23 June 2027**, or part-time (20 h/week) in Barcelona from **mid-April 2027** · open to an industry Bachelor's thesis
 
-📧 [adruizherrero@gmail.com](mailto:adruizherrero@gmail.com) · 🗣️ Spanish (native) · Catalan (native, C1 certificate) · English (B2, C1 in progress)
+📧 [adruizherrero@gmail.com](mailto:adruizherrero@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/adam-ruiz-herrero/) · 🗣️ Spanish (native) · Catalan (native, C1 certificate) · English (B2, C1 in progress)
 
 ## Projects
 
